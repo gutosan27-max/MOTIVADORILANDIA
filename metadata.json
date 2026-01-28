@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Código da Liberdade - 30 Dias",
+  "description": "Transforme sua vida com o Desafio de 30 Dias do Código da Liberdade. Execute micro-vitórias diárias, acumule pontos e conquiste a Mentalidade de Dono através da gamificação inspirada no livro.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
